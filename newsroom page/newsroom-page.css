@@ -1,0 +1,85 @@
+:root {
+    --cream: #FDFDFB;
+    --dark: #121212;
+    --gray-text: #666666;
+    --soft-gray: #F2F2F0;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #FFFFFF;
+    color: var(--dark);
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Gallery Card Styles */
+.gallery-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 1.5rem;
+    cursor: pointer;
+    transition: all 0.5s ease;
+}
+
+.gallery-card img {
+    transition: transform 1.5s cubic-bezier(0.22, 1, 0.36, 1);
+    width: 100%;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+}
+
+.gallery-card:hover img {
+    transform: scale(1.05);
+}
+
+.category-tag {
+    font-size: 10px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    color: #CCCCCC;
+    margin-bottom: 0.5rem;
+    display: inline-block;
+}
+
+.nav-link {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--dark);
+    opacity: 0.8;
+    transition: opacity 0.3s ease;
+}
+
+.nav-link:hover {
+    opacity: 1;
+}
+
+footer h5 {
+    font-size: 10px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    color: #CCCCCC;
+}
+
+.footer-text {
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--gray-text);
+}
+
+/* Simple Fade In Animation */
+.fade-in {
+    animation: fadeIn 1s ease-out forwards;
+}
+
+@keyframes fadeIn {
+    from { 
+        opacity: 0; 
+        transform: translateY(20px); 
+    }
+    to { 
+        opacity: 1; 
+        transform: translateY(0); 
+    }
+}

@@ -1,0 +1,171 @@
+:root {
+    --cream: #FDFDFB;
+    --dark: #121212;
+    --soft-gray: #F2F2F0;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--cream);
+    color: var(--dark);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+.glass-nav {
+    background: rgba(253, 253, 251, 0.8);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(0,0,0,0.03);
+}
+
+/* Gallery Card Styles */
+.gallery-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 1.5rem;
+    cursor: pointer;
+    flex-shrink: 0;
+    width: 80vw;
+    max-width: 520px;
+}
+
+.blur-overlay {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    backdrop-filter: blur(0px);
+    background: rgba(0, 0, 0, 0.25);
+    transition: all 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    text-align: center;
+    color: white;
+    z-index: 10;
+}
+
+.gallery-card:hover .blur-overlay {
+    opacity: 1;
+    backdrop-filter: blur(15px);
+}
+
+.gallery-card img {
+    transition: transform 1.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.gallery-card:hover img {
+    transform: scale(1.05);
+}
+
+/* Slider Tracks */
+.slider-window {
+    overflow: visible;
+    width: 100%;
+}
+
+.slider-track, .testi-track {
+    display: flex;
+    will-change: transform;
+}
+
+/* Testimonial Specifics */
+.testi-window {
+    overflow: hidden;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.testi-card {
+    flex-shrink: 0;
+    width: 100%;
+    padding: 10px;
+}
+
+.testi-box {
+    background: white;
+    border-radius: 2.5rem;
+    padding: 4rem 2rem;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 10px 40px -15px rgba(0,0,0,0.05);
+    border: 1px solid rgba(0,0,0,0.03);
+}
+
+/* Navigation Components */
+.nav-btn {
+    width: 3.5rem;
+    height: 3.5rem;
+    border-radius: 50%;
+    border: 1px solid rgba(18, 18, 18, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    background: white;
+}
+
+.nav-btn:hover {
+    background: var(--dark);
+    color: white;
+    border-color: var(--dark);
+    transform: scale(1.05);
+}
+
+.dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: rgba(0,0,0,0.1);
+    transition: all 0.4s ease;
+    cursor: pointer;
+}
+
+.dot.active {
+    width: 24px;
+    border-radius: 10px;
+    background: var(--dark);
+}
+
+/* Form Inputs Custom Styling */
+.form-input {
+    background: transparent;
+    border-bottom: 1px solid rgba(18, 18, 18, 0.1);
+    padding: 1rem 0;
+    width: 100%;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.form-input:focus {
+    border-bottom: 1px solid var(--dark);
+}
+
+.form-label {
+    font-size: 10px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    color: #ccc;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+@keyframes scrollLine {
+    0% { transform: translateY(-100%); }
+    100% { transform: translateY(200%); }
+}
+
+.animate-scroll-line {
+    animation: scrollLine 2s infinite cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+.hide-scrollbar::-webkit-scrollbar { display: none; }

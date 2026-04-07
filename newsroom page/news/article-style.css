@@ -1,0 +1,83 @@
+:root {
+    --dark: #121212;
+    --gray-text: #666666;
+    --soft-gray: #F8F8F8;
+    --accent: #E5E1A4;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #FFFFFF;
+    color: var(--dark);
+    -webkit-font-smoothing: antialiased;
+}
+
+.category-tag {
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    color: var(--dark);
+    opacity: 0.4;
+}
+
+/* Typography for Article Content */
+.article-content p {
+    font-size: 1.125rem;
+    line-height: 1.8;
+    color: #444;
+    margin-bottom: 1.5rem;
+}
+
+.article-content h2 {
+    font-size: 2rem;
+    font-weight: 800;
+    margin-top: 3rem;
+    margin-bottom: 1.5rem;
+    letter-spacing: -0.02em;
+}
+
+.article-content h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+
+.article-content ul, 
+.article-content ol {
+    margin-bottom: 2rem;
+    padding-left: 1.25rem;
+}
+
+.article-content li {
+    font-size: 1.125rem;
+    margin-bottom: 0.75rem;
+    color: #444;
+}
+
+/* Layout Elements */
+.image-container {
+    border-radius: 2rem;
+    overflow: hidden;
+}
+
+.bg-soft-gray {
+    background-color: var(--soft-gray);
+}
+
+/* Animations */
+.fade-in {
+    animation: fadeIn 1s ease-out forwards;
+}
+
+@keyframes fadeIn {
+    from { 
+        opacity: 0; 
+        transform: translateY(20px); 
+    }
+    to { 
+        opacity: 1; 
+        transform: translateY(0); 
+    }
+}
